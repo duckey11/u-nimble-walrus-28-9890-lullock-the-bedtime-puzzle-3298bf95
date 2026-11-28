@@ -115,6 +115,11 @@
     font-weight: 400;
     color: var(--moon);
     letter-spacing: 0.12em;
+    animation: finalFade 2s ease both;
+  }
+  @keyframes finalFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
   #final p { margin: 0; color: var(--ink-dim); font-style: italic; font-size: 16px; }
   .controls {
